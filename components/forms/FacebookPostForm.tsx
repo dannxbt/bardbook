@@ -27,7 +27,7 @@ const FacebookPostForm = () => {
       console.log("POST", post);
     } catch (error) {
       if (error instanceof ZodError) {
-        console.error("Validation error:", error.errors);
+        console.error("Validation error:", error.issues);
       } else {
         console.error("Error creating user:", error);
       }
